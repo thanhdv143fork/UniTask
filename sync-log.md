@@ -56,3 +56,4 @@ Automatically updated by the [Sync Upstream](.github/workflows/sync-upstream.yml
 | 2026-12-14 17:28:31 | Cysharp/UniTask | a77a1b4 | Already up to date |
 | 2026-12-15 21:42:51 | Cysharp/UniTask | a77a1b4 | Already up to date |
 | 2026-12-16 13:29:27 | Cysharp/UniTask | a77a1b4 | Already up to date |
+| 2026-12-17 08:28:45 | Cysharp/UniTask | a77a1b4 | Already up to date |
